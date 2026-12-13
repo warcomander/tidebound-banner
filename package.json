@@ -1,0 +1,9 @@
+{
+  "name": "tidebound-banner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tidebound Banner — turn-based tactics on a tidal causeway. Static offline canvas game, no dependencies.",
+  "scripts": { "start": "node serve.ts", "test": "node tests/wintest.mjs" },
+  "license": "MIT"
+}

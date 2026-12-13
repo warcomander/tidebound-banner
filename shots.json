@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7" },
+  { "name": "2-enemy-intent.jpg", "query": "?shot=intent&seed=7" },
+  { "name": "3-ability-combo.jpg", "query": "?shot=combo&seed=7" },
+  { "name": "4-victory.jpg", "query": "?shot=victory&seed=7" }
+]
